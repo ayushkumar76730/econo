@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+  .backface-hidden {
+    backface-visibility: hidden;
+  }
+}
+
+.prose {
+  @apply text-slate-700 leading-relaxed;
+}
+.prose h1, .prose h2, .prose h3, .prose h4 {
+  @apply text-slate-900 font-semibold mt-8 mb-4;
+}
+.prose h1 { @apply text-3xl; }
+.prose h2 { @apply text-2xl border-b border-slate-200 pb-2; }
+.prose h3 { @apply text-xl; }
+.prose p { @apply mb-4; }
+.prose ul { @apply list-disc pl-6 mb-4 space-y-2; }
+.prose ol { @apply list-decimal pl-6 mb-4 space-y-2; }
+.prose strong { @apply font-semibold text-slate-900; }
+.prose blockquote { @apply border-l-4 border-indigo-500 pl-4 italic text-slate-600; }
